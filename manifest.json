@@ -1,0 +1,20 @@
+{
+  "name": "VH - Quản Lý Đóng Thùng & Hồ Sơ Xe",
+  "short_name": "VH Hồ Sơ Xe",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "./none.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./none.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
